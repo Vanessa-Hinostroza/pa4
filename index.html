@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelloKittyCafe</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="shortcut icon" href="HelloKitty.webp" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+
+    <script>
+      $(function(){
+        $(".slider").bxSlider({
+            auto: true,
+            stopAutoOnClick: true,
+            pager: true,
+            captions:true
+        });
+      });
+    </script>
+</head>
+<body>
+    <div class="grid-container">
+        <div class="header">
+            <div class="slider">
+                <div><img src="baner 1.jpg"></div>
+                <div><img src="baner 2.jpg"></div>
+                <div><img src="baner 3.jpg"></div>
+                <div><img src="baner 4.jpg"></div>
+            </div>
+        </div>
+        <div class="section">
+        <h2>Descubre el dulce mundo de Hello Kitty</h2> 
+        <div class="article1">
+            <h3>Platillos</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Alias doloremque voluptate reiciendis et, sapiente voluptatum odio quas optio nam, iusto magni rerum fugiat repudiandae velit, vel ducimus dolore sit.</p>
+                <img src="comida.jpg" alt="img1">
+        </div>
+        <div class="article2">
+                <h3>Eventos</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Alias doloremque voluptate reiciendis et, sapiente voluptatum odio quas optio nam, iusto magni rerum fugiat repudiandae velit, vel ducimus dolore sit.</p>
+                <img src="evento.jpg" alt="img2">
+        </div>
+        <div class="formulario">
+            <h3>Regístrate</h3>
+            <form action="get" name="form1">
+                <label>Nombre:</label>
+                <input type="text" name="nombre">
+                <label>Celular*</label>
+                <input type="text" name="celular">
+                <label>Correo electrónico:</label>
+                <input type="email" name="correo">
+                <div id="botones">
+                <input class="btn" type="submit" value="Registrarse">
+                </div>
+            </form>
+        </div>     
+        
+        </div>
+     <div class="footer">
+            <p> © 2025 HelloKittyCafe - Cafetería</p>
+            <p>Dirección: Plaza Carso 1F Polanco, CDMX</p>
+            <ul>
+                <li><a href="https://www.facebook.com/HelloKittyCafeMx" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li><a href="https://www.instagram.com/hellokittycafemx/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                <li><a href="https://www.tiktok.com/@hellokittycafemx" target="_blank"><i class="fa-brands fa-tiktok"></i></a></li>
+            </ul>
+        </div>      
+    </div>
+    <script src="jquery/programa.js"></script>
+</body>
+</html>
